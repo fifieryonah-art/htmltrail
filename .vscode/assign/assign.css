@@ -1,0 +1,15 @@
+.skate{
+    background-color: aliceblue;
+    color: aqua;
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    border: 20px;
+
+}
+#play{
+    background-color: aquamarine;
+    margin: 30px;
+    border-radius: 200px;
+    border: 2px solid green;
+}
